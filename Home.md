@@ -11,3 +11,20 @@ L'arène doit pouvoir accueillir au moins 26 ou 27 ia
 **idées à mettre dans le jeu : **
 -Quantité de mouvement.
 -Type d'attaque ( Unique ? / Multiple ?) 
+
+fonctions à faire :
+
+-menus
+ 
+-définir la carte LOUIS
+-mouvement de la carte LOUIS
+-gestion des obstacles STEPHEN
+
+-gestion des joueurs (initialisation sur carte + mort) ANTOINE 
+-créer ia test TOTO
+
+-gestion des tours de jeu (120 tours max) CLÉMENCE
+-lancer de dé aléatoire JULIETTE
+-affichage de la carte modifiée JULIETTE
+
+-affichage final (carte + nombre de tours + classement)
