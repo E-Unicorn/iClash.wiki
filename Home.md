@@ -14,7 +14,7 @@ L'arène doit pouvoir accueillir au moins 26 ou 27 ia
 
 fonctions à faire :
 
--menus
+-menus CLÉMENCE
 
  
 -définir la carte LOUIS
