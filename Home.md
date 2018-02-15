@@ -8,3 +8,5 @@ on a le choix entre attaquer et se déplacer. Pas de barre de vie (oneshot).
 
 
 **idées à mettre dans le jeu : **
+-Quantité de mouvement.
+-Type d'attaque ( Unique ? / Multiple ?) 
