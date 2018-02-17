@@ -19,8 +19,8 @@ Plusieurs étapes :
 
 En fonction du résultat : 
 
-      - Si l'ia est au bord de la map => bouge vers le centre
-      - Si l'ia a un joueur dans son rayon du radar, elle l'attaque (dépend de comment on définit la portée des attaques)
-      - Si l'ia est ni au bord, ni en "danger", elle joue la défensive (reste immobile en mode défense)
+- Si l'ia est au bord de la map => bouge vers le centre
+- Si l'ia a un joueur dans son rayon du radar, elle l'attaque (dépend de comment on définit la portée des attaques)
+- Si l'ia est ni au bord, ni en "danger", elle joue la défensive (reste immobile en mode défense)
 
 
