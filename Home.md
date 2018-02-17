@@ -9,8 +9,8 @@ On a le choix entre attaquer et se déplacer. Pas de barre de vie (oneshot).
 L'arène doit pouvoir accueillir au moins 26 ou 27 ia 
 
 **idées à mettre dans le jeu : **
--Quantité de mouvement.
--Type d'attaque ( Unique ? / Multiple ?) 
+- Quantité de mouvement.
+- Type d'attaque ( Unique ? / Multiple ?)     /// DEFINIR UNE PORTEE D'ATTAQUE \\\
 
 fonctions à faire :
 
