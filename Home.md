@@ -36,5 +36,5 @@ fonctions à faire :
 -affichage de la carte modifiée JULIETTE
 
 
--affichage final (carte + nombre de tours + classement)
+-affichage final (carte + nombre de tours + classement) CLEMENCE
 
