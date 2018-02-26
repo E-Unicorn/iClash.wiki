@@ -1,5 +1,13 @@
 ## Ia Random : 
 
+**MAJ :**
+
+**(26/02)**
+On enlève le système d'attaque ! On "tue" lorsqu'on va sur la case d'un autre joueur. Il est possible de refaire un système de combats mais c'est assez complexe et je sais pas si on aura le temps. De plus, on est plus obligé d'avoir une ia qui retourne un seul entier, je maintiens donc le système de défense. 
+Questions : avec le système de toucher/tué, comment fonctionne la défense ? Est-il possible de se défendre plusieurs coups à la suite (ou obligation de bouger un coup ?)
+
+_______________________________________________________________________________________________________________________
+
 Doit prendre en paramètre les coordonnées de la map et le statut défense (pour pas que l'ia se fasse buter en mode défense).
 
 - Faire un booléen pour le statut de défense.
