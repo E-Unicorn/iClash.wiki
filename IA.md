@@ -1,4 +1,4 @@
-# Développer des ia selon ses capacités :
+# Développer des ia selon ces capacités :
 
 Niveau 1 : Poser des bombes stratégiquement
 
