@@ -1,4 +1,4 @@
-# Règles du jeu :
+# Règle du jeu :
 
 Le but : être le dernier survivant sur la carte. Aussi simple que ça en à l'air. Chaque partie peut accueillir 
 
