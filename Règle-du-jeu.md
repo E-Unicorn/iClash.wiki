@@ -8,7 +8,7 @@ Chaque joueur se déplace de seulement une case (haut, bas, gauche, droite); le 
 
 ![](https://github.com/czantoine/iclash/blob/master/wikidoc/2.png)
 
-La bombe explose au bout de 3 tours en forme de croix 10 x 10. L'explosion n'affecte pas les autres bombes, et sont stoppées par les murs. Si l'explosion touche un joueur alors il meurt et est illuminé, un joueur bloque l'explosion comme un mur. 
+La bombe explose au bout de 3 tours en forme de croix 10 x 10. L'explosion n'affecte pas les autres bombes, et sont stoppées par les murs. Si l'explosion touche un joueur alors il meurt et est éliminer, un joueur bloque l'explosion comme un mur. 
 
 ![](https://github.com/czantoine/iclash/blob/master/wikidoc/1.png)
 
